@@ -159,21 +159,7 @@ AI 影像辨識模組則另外使用第一人稱視角影像進行 CPR 手部姿
 
 ---
 
-
-## 6. 開發環境
-
-- Unity 6000
-- C#
-- Meta Quest 3
-- Meta XR SDK
-- ESP32
-- Arduino IDE
-- YOLOv8
-- ONNX
-
----
-
-## 7. 測試影片
+## 6. 測試影片
 https://youtu.be/D7hdBvHZRAA
 
 本專案為 CPR 教學與訓練輔助系統，僅供學習及技術展示使用，非醫療用途。
